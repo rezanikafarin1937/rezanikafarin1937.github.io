@@ -1,0 +1,219 @@
+.parent {
+  display: flex;
+  flex-direction: row-reverse;
+
+  gap: 0.5rem;
+
+  @media (max-width: 425px) {
+    flex-direction: column;
+    width: 100%;
+  }
+  @media (min-width: 426px) and (max-width: 768px) {
+    justify-content: space-between;
+  }
+
+  &__zoom {
+    width: calc(50% - 1rem);
+
+    @media (max-width: 425px) {
+      width: 100%;
+    }
+  }
+  &__description {
+    width: calc(50% - 1rem);
+    background-color: #eee;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    direction: rtl;
+    padding: 2rem;
+    color: var(--global-text);
+
+    @media (max-width: 425px) {
+      width: 100%;
+    }
+
+  }
+    p {
+      font-size: 14px;
+      text-align: justify;
+    }
+  &__size{
+    border: 2px solid #ddd;
+    border-radius: .5rem;
+    padding: .5rem 1rem;
+    margin: 0 .75rem .75rem 0;
+    font-size: .75rem !important;
+    color : var(--active-text);
+    cursor: pointer;
+    text-wrap: nowrap;
+    display: inline-block;
+
+    @media (max-width : 425px) {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+  }
+
+  &__wrappersize{
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__helpbox{
+    padding: 2rem;
+    background-color: #fff;
+    border-radius: 1rem;
+  }
+  &__chatter{
+    text-align: justify;
+  }
+  &__title {
+    font-size: 1.3rem;
+    color: var(--title-product);
+    margin-bottom: 1rem !important;
+  }
+  &__othertitle{
+    font-size: .9rem;
+    color: var(--title-product);
+    margin-bottom: .5rem !important;
+
+  }
+
+  &__wrapperprice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    gap: 1rem;
+
+    @media (max-width: 425px) {
+      margin: 1rem 0;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__pricebox {
+    background-color: var(--bg-site);
+    color: var(--active-text);
+    font-size: 2rem;
+    border-radius: 1rem;
+    padding: 0.5rem 1rem;
+    text-wrap: nowrap;
+  }
+  &__infobox {
+    padding: 2rem;
+  }
+
+  &__btnwrapper {
+    display: flex;
+    margin: 1rem 0;
+
+    @media (max-width: 320px) {
+      flex-wrap: wrap;
+      justify-content: start;
+      gap: 1rem;
+    }
+    @media (min-width: 321px) and (max-width: 425px) {
+      gap: 1rem;
+    }
+  }
+
+  &__btn {
+    background-color: var(--bg-btn);
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    color: var(--bg-site);
+    font-weight: 400;
+    font-size: 14px;
+    cursor: pointer;
+    text-wrap: nowrap;
+  }
+  &__btnfast {
+    @extend .parent__btn;
+    background-color: var(--color-site-two);
+    margin-right: 1rem;
+
+    @media (max-width: 425px) {
+      margin: 0;
+    }
+  }
+  &__info {
+    font-size: 14px;
+    color: var(--info-product);
+    text-align: justify;
+    line-height: 30px;
+  }
+
+  &__wrapperbox{
+    border: 1px solid #ddd;
+    border-radius: 1rem;
+    padding-bottom: 1rem;
+
+  }
+
+  &__boxinfo {
+    background-color: var(--bg-site);
+    border-radius: 1rem;
+    padding: .5rem 2rem;
+    margin-top: 0.5rem;
+    max-height: 150px;
+    overflow-y: scroll;
+    direction: rtl;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--active-text) #eee;
+
+    &::-webkit-scrollbar {
+      width: 5px;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      background-color: var(--active-text);
+      border-radius: 10px;
+    }
+
+    &::-webkit-scrollbar-track {
+      background-color: #eee;
+    }
+  }
+  &__wrappertitle {
+    display: flex;
+    color: var(--global-text);
+    flex-direction: row-reverse;
+    justify-content: start;
+    align-items: center;
+    padding: 1rem 2rem 2rem 0;
+    direction: rtl;
+
+  }
+  &__titlepage {
+    font-size: 1rem;
+    font-weight :100 !important;
+    text-align: right;
+    margin-top: 2rem;
+  }
+  &__titlebox{
+    background-color: #ddd;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    width: 100%;
+    color : var(--color-site);
+    padding: 1rem 2rem;
+  }
+
+  &__arrow {
+    width: .5rem;
+    height: .5rem;
+    border: 2px solid var(--active-text);
+    display: inline-block;
+    border-bottom: none;
+    border-right: none;
+    transform: rotate(-45deg);
+    border-radius: .125rem;
+    margin: 0 .5rem;
+  }
+}

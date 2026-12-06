@@ -1,0 +1,73 @@
+.parent {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.parent__ltr {
+  margin: 0 .25rem .25rem 0;
+}
+
+.parent__rtl {
+  margin: 0 0 .25rem .25rem;
+}
+
+.parent__input {
+  width: 106px;
+  height: 106px;
+  background-color: #eee;
+  border: 1px dashed #999;
+  border-radius: 0.5rem;
+  position: relative;
+  display: flex;
+  justify-items: center;
+  align-items: center;
+}
+
+.parent__input input {
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  position: absolute;
+  cursor: pointer;
+}
+
+.parent__input::after {
+  content: "+";
+  color: #999;
+  font-size: 40px;
+  font-weight: bold;
+  pointer-events: none;
+  width: 100%;
+  text-align: center;
+}
+
+.parent__item {
+  position: relative;
+}
+
+.parent__image {
+  width: 106px;
+  height: 106px;
+  border-radius: 0.25rem;
+}
+
+.parent__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.25rem;
+}
+
+.parent__del {
+  position: absolute;
+  width: 1rem;
+  height: 1rem;
+  top: 0.25rem;
+  left: .25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

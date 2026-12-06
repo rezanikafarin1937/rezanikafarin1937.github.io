@@ -1,0 +1,160 @@
+
+.whyPoshana {
+  padding: 5rem 1.5rem;
+  background: var(--bg-site);
+  color: var(--color-site);
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 3rem;
+
+  .subtitle {
+    display: inline-block;
+    color: var(--active-text);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 0.8rem;
+  }
+
+  h2 {
+    color: var(--title-product);
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+
+    span {
+      color: var(--active-text);
+    }
+  }
+
+  p {
+    color: var(--global-text);
+    font-size: 0.95rem;
+    line-height: 2;
+  }
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  position: relative;
+  padding: 2rem 1.3rem;
+  text-align: center;
+  background: var(--background);
+  border: 1px solid var(--bg-input);
+  border-radius: 18px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-7px);
+    border-color: var(--active-text);
+    box-shadow: 0 12px 30px var(--bg-wrapper);
+
+    .icon {
+      background: var(--active-text);
+      color: #fff;
+      transform: scale(1.05);
+    }
+  }
+
+  .icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1.4rem;
+    border-radius: 20px;
+    color: var(--active-text);
+    background: #e06c691a;
+    transition: all 0.3s ease;
+  }
+
+  h3 {
+    color: var(--title-product);
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-bottom: 0.8rem;
+  }
+
+  p {
+    color: var(--global-text);
+    font-size: 0.87rem;
+    line-height: 2;
+    margin: 0;
+  }
+}
+
+// Responsive
+
+@media (max-width: 992px) {
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .whyPoshana {
+    padding: 3.5rem 1rem;
+  }
+
+  .heading {
+    margin-bottom: 2rem;
+
+    h2 {
+      font-size: 1.65rem;
+    }
+
+    p {
+      font-size: 0.85rem;
+    }
+  }
+
+  .features {
+    gap: 0.9rem;
+  }
+
+  .card {
+    padding: 1.5rem 0.8rem;
+    border-radius: 14px;
+
+    .icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      margin-bottom: 1rem;
+    }
+
+    h3 {
+      font-size: 0.9rem;
+    }
+
+    p {
+      font-size: 0.78rem;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card .icon {
+    transition: none;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+}
