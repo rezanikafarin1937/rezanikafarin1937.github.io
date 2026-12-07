@@ -1,11 +1,15 @@
-export const BASE_PATH = "";
+
+const BASE_PATH = "/poshana";
+
 const PRODUCTS_URL = `${BASE_PATH}/database/products.json`;
 const USAGES_URL = `${BASE_PATH}/database/usage.json`;
 export async function fetchProducts() {
-  const response = await fetch(PRODUCTS_URL);
+  const response = await fetch(PRODUCTS_URL, {
+    cache: "no-store",
+  });
 
   if (!response.ok) {
-    throw new Error("خطا در دریافت محصولات");
+    throw new Error(`خطا در دریافت محصولات: ${response.status}`);
   }
 
   const result = await response.json();
@@ -14,10 +18,12 @@ export async function fetchProducts() {
 }
 
 export async function fetchUsages() {
-  const response = await fetch(USAGES_URL);
+  const response = await fetch(USAGES_URL, {
+    cache: "no-store",
+  });
 
   if (!response.ok) {
-    throw new Error("خطا در دریافت کاربردها");
+    throw new Error(`خطا در دریافت کاربردها: ${response.status}`);
   }
 
   const result = await response.json();

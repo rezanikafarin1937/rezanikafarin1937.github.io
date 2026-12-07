@@ -11,16 +11,15 @@
   --bg-input: #e4e4e4;
   --bg-site: #ffff;
   --color-site: #515151;
-  --color-site-two : #489fdf;
+  --color-site-two: #489fdf;
   --global-text: #788185;
   --global-search-color: #818181;
-  --bg-communication : #737373;
-  --bg-footer : #e99895;
-  --bg-wrapper : #0000001a;
-  --title-product : #292b2c;
-  --bg-btn : #66bb6a;
-  --info-product : #e74c3c;
-
+  --bg-communication: #737373;
+  --bg-footer: #e99895;
+  --bg-wrapper: #0000001a;
+  --title-product: #292b2c;
+  --bg-btn: #66bb6a;
+  --info-product: #e74c3c;
 }
 
 * {
@@ -39,21 +38,20 @@ body {
   height: 101%;
 }
 
-html{
+body {
   background-color: var(--bg-site);
 }
 
-.space{
+.space {
   margin: 2rem 0;
 }
-.space-mobile-mode{
-  margin : 2rem 0;
-  
-  @media (max-width : 425px) {
+.space-mobile-mode {
+  margin: 2rem 0;
+
+  @media (max-width: 425px) {
     margin: 0.5rem 0;
   }
 }
-
 
 /* صرفا برای برداشتن اسکرول */
 .no-scrollbar::-webkit-scrollbar {
@@ -61,12 +59,9 @@ html{
 }
 
 .no-scrollbar {
-  -ms-overflow-style: none;  /* IE */
-  scrollbar-width: none;     /* Firefox */
+  -ms-overflow-style: none; /* IE */
+  scrollbar-width: none; /* Firefox */
 }
-
-
-
 
 @theme inline {
   --color-background: var(--background);
@@ -88,7 +83,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-.title{
+.title {
   font-size: 2rem;
-  color : var(--color-site);
+  color: var(--color-site);
 }

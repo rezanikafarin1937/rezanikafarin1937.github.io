@@ -1,5 +1,5 @@
 
-export const basePath = "";
+export const basePath = "/poshana";
 
 export const publicPath = (path) => {
   return `${basePath}${path.startsWith("/") ? path : `/${path}`}`;
