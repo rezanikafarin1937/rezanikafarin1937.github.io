@@ -33,14 +33,14 @@ const Navbar = () => {
             <Logo />
 
             <ul
-              className="max-[769px]:hidden p-4 flex flex-row items-center max-h-[50px] text-[var(--global-text)] text-sm"
+              className="max-[769px]:hidden p-4 flex flex-row items-center max-h-[50px] text-[var(--global-text)] text-x"
               dir="rtl"
             >
               {navs.map((nav, index) => (
                 <li
-                  className={`ml-4 transition duration-300 ease-in-out ${
+                  className={`hover:!border-[var(--active-text)] pb-0.5 border-b-2 border-transparent ml-4 transition duration-300 ease-in-out ${
                     pathName === nav.link
-                      ? "text-[var(--active-text)] border-b"
+                      ? "text-[var(--active-text)] !border-b-2 !border-[var(--active-text)]"
                       : ""
                   }`}
                   key={index}

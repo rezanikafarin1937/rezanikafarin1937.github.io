@@ -12,7 +12,7 @@ export function productImagePath(filename) {
 
 // تصاویر کوچک مخصوص کارت محصولات
 export function productThumbnailPath(filename) {
-  return publicPath(`/uploads-thumb/${filename}.webp`);
+  return publicPath(`/uploads-webp/${filename}.webp`);
 }
 
 

@@ -9,6 +9,7 @@ import {
   FaWhatsapp,
   FaPaperPlane,
 } from "react-icons/fa6";
+import Link from "next/link";
 
 import styles from "./contact.module.scss";
 
@@ -180,10 +181,10 @@ export default function Contact() {
               />
             </div>
 
-            <button type="submit" className={styles.submitButton}>
+            <Link href="/login" className={styles.submitButton}>
               <span>ارسال پیام</span>
               <FaPaperPlane />
-            </button>
+            </Link>
 
             {submitted && (
               <p className={styles.formNotice} role="status">

@@ -77,11 +77,26 @@
     cursor: pointer;
   }
 
+  &__none{
+    @media (max-width : 375px) {
+      display: none;
+    }
+  }
+
+  &__developer{
+    font-size: .75rem;
+    color : var(--info-product);
+  }
+
   &__copy {
     color: #000000;
     direction: rtl;
     p {
       text-align: center;
+    }
+
+    @media (max-width : 768px) {
+      margin-bottom: 3rem;
     }
   }
 

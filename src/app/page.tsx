@@ -26,18 +26,18 @@ interface IStoreProps {
 }
 
 const supports = [
-  "/support/support1.png",
-  "/support/support2.png",
-  "/support/support3.png",
-  "/support/support4.png",
+  "/support/support1.webp",
+  "/support/support2.webp",
+  "/support/support3.webp",
+  "/support/support4.webp",
 ];
 const categories = [
-  "/generalcategory/cat1.jpg",
-  "/generalcategory/cat2.jpg",
-  "/generalcategory/cat3.jpg",
+  "/generalcategory/cat1.webp",
+  "/generalcategory/cat2.webp",
+  "/generalcategory/cat3.webp",
 ];
 const linkOfCategories = ["/feminine", "/menswear", "/kidswear"];
-const catBaby = ["/generalcategory/cat4.jpg", "/generalcategory/cat5.jpg"];
+const catBaby = ["/generalcategory/cat4.webp", "/generalcategory/cat5.webp"];
 
 async function Store({ searchParams }: IStoreProps) {
   const usages = await fetchUsage();
@@ -70,7 +70,7 @@ async function Store({ searchParams }: IStoreProps) {
         <h1 className="relative top-9 text-[var(--active-text)] text-right text-[2rem] pr-4  max-[426px]:text-[1.5rem]">
           فروشگاه پوشانا
         </h1>
-
+        <br />
         <Support
           images={categories}
           links={linkOfCategories}
@@ -100,6 +100,7 @@ async function Store({ searchParams }: IStoreProps) {
         <h3 className="text-[var(--active-text)] text-right text-[2rem] pr-4 max-[426px]:text-[1.5rem]">
           فروشگاه نوجوانان
         </h3>
+        <br />
         <Support images={catBaby} links={["/boys", "/girls"]} rounded="all" />
         <div className="space-mobile-mode"></div>
         <Guarantee />

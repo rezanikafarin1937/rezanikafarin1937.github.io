@@ -39,7 +39,7 @@
   }
 
   &__title {
-    color: var(--color-site);
+    color: var(--bg-site) !important;
     white-space: nowrap;
     text-overflow: ellipsis;
     max-width: 250px;
@@ -53,6 +53,7 @@
   &__price {
     width: 100%;
     color: var(--active-text);
+    font-size: 1.1rem;
     display: flex;
     flex-direction: column;
     justify-content: center;

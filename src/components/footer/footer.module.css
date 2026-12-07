@@ -81,6 +81,17 @@
   cursor: pointer;
 }
 
+@media (max-width: 375px) {
+  .footer__none {
+    display: none;
+  }
+}
+
+.footer__developer {
+  font-size: .75rem;
+  color: var(--info-product);
+}
+
 .footer__copy {
   color: #000000;
   direction: rtl;
@@ -88,6 +99,12 @@
 
 .footer__copy p {
   text-align: center;
+}
+
+@media (max-width: 768px) {
+  .footer__copy {
+    margin-bottom: 3rem;
+  }
 }
 
 .footer__location {

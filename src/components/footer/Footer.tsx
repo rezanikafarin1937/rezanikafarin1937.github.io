@@ -1,4 +1,3 @@
-
 import {
   Whatsapp,
   Instagram,
@@ -16,7 +15,6 @@ import styles from "./footer.module.scss";
 const Footer = () => {
   return (
     <footer className={styles.footer}>
-
       {/* About Poshana */}
       <section
         className={styles.footer__card}
@@ -24,25 +22,22 @@ const Footer = () => {
       >
         <div>
           <h2>
-            <strong className={styles.footer__title}>
-              سایت لباس پوشانا
-            </strong>
+            <strong className={styles.footer__title}>سایت لباس پوشانا</strong>
           </h2>
 
           <p>
-            فروشگاه لباس پوشانا اراک مجموعه‌ای کامل و جامع
-            برای خرید انواع لباس راحتی، بیرونی، زمستانه و
-            تابستانه زنانه، مردانه و بچگانه است. پوشانا با
-            هدف عرضه پوشاک باکیفیت و قیمت مناسب فعالیت می‌کند
-            و تلاش دارد تجربه‌ای آسان و رضایت‌بخش از خرید
-            اینترنتی لباس را برای مشتریان خود فراهم کند.
+            فروشگاه لباس پوشانا اراک مجموعه‌ای کامل و جامع برای خرید انواع لباس
+            راحتی، بیرونی، زمستانه و تابستانه زنانه، مردانه و بچگانه است. پوشانا
+            با هدف عرضه پوشاک باکیفیت و قیمت مناسب فعالیت می‌کند و تلاش دارد
+            تجربه‌ای آسان و رضایت‌بخش از خرید اینترنتی لباس را برای مشتریان خود
+            فراهم کند.
           </p>
         </div>
 
         <div className={styles.footer__address}>
           <div className={styles.footer__enamad}>
             <img
-              src={publicPath("/enamad/footer-post.png")}
+              src={publicPath("/enamad/footer-post.webp")}
               alt="نشان مربوط به خدمات پستی فروشگاه پوشانا"
               loading="lazy"
             />
@@ -50,7 +45,7 @@ const Footer = () => {
 
           <div className={styles.footer__enamad}>
             <img
-              src={publicPath("/enamad/enamad.png")}
+              src={publicPath("/enamad/enamad.webp")}
               alt="نماد اعتماد الکترونیکی فروشگاه پوشانا"
               loading="lazy"
             />
@@ -58,7 +53,7 @@ const Footer = () => {
 
           <div className={styles.footer__enamad}>
             <img
-              src={publicPath("/enamad/footer-parsian.png")}
+              src={publicPath("/enamad/footer-parsian.webp")}
               alt="نشان درگاه پرداخت پارسیان"
               loading="lazy"
             />
@@ -67,14 +62,11 @@ const Footer = () => {
       </section>
 
       {/* Store Location */}
-      <section
-        className={styles.footer__card}
-        aria-label="آدرس فروشگاه پوشانا"
-      >
+      <section className={styles.footer__card} aria-label="آدرس فروشگاه پوشانا">
         <div className={styles.footer__location}>
           <div className="flex flex-col items-center">
             <img
-              src={publicPath("/location/Location.png")}
+              src={publicPath("/location/Location.webp")}
               alt="موقعیت مکانی فروشگاه پوشانا"
               loading="lazy"
             />
@@ -84,8 +76,8 @@ const Footer = () => {
             </h3>
 
             <p className="dir-rtl">
-              فروشگاه لباس پوشانا در شهر اراک واقع شده است
-              و به راحتی از نقاط مختلف شهر قابل دسترسی است.
+              فروشگاه لباس پوشانا در شهر اراک واقع شده است و به راحتی از نقاط
+              مختلف شهر قابل دسترسی است.
             </p>
           </div>
         </div>
@@ -93,7 +85,7 @@ const Footer = () => {
         <div className={styles.footer__address}>
           <div>
             <img
-              src={publicPath("/location/waze.png")}
+              src={publicPath("/location/waze.webp")}
               alt="مسیریابی فروشگاه پوشانا با ویز"
               loading="lazy"
             />
@@ -101,7 +93,7 @@ const Footer = () => {
 
           <div>
             <img
-              src={publicPath("/location/google-map.png")}
+              src={publicPath("/location/google-map.webp")}
               alt="مسیریابی فروشگاه پوشانا با گوگل مپ"
               loading="lazy"
             />
@@ -109,7 +101,7 @@ const Footer = () => {
 
           <div>
             <img
-              src={publicPath("/location/neshan.png")}
+              src={publicPath("/location/neshan.webp")}
               alt="مسیریابی فروشگاه پوشانا با نشان"
               loading="lazy"
             />
@@ -125,16 +117,13 @@ const Footer = () => {
         <div className={styles.footer__location}>
           <div>
             <div className="flex flex-col items-center">
-
               <img
-                src={publicPath("/location/Calling.png")}
+                src={publicPath("/location/Calling.webp")}
                 alt="تماس با پشتیبانی پوشانا"
                 loading="lazy"
               />
 
-              <h3 className="text-[1.25rem] text-center mt-4">
-                تلفن پشتیبانی
-              </h3>
+              <h3 className="text-[1.25rem] text-center mt-4">تلفن پشتیبانی</h3>
 
               <a
                 href="tel:01791013704"
@@ -146,24 +135,18 @@ const Footer = () => {
               </a>
 
               <p>
-                در صورت بروز هرگونه مشکل یا داشتن سؤال،
-                با شماره پشتیبانی پوشانا تماس بگیرید.
-                تیم پشتیبانی آماده پاسخگویی به شماست.
+                در صورت بروز هرگونه مشکل یا داشتن سؤال، با شماره پشتیبانی پوشانا
+                تماس بگیرید. تیم پشتیبانی آماده پاسخگویی به شماست.
               </p>
 
               <div className={styles.footer__link}>
-                <Link href="/contact">
-                  تماس با ما
-                </Link>
+                <Link href="/contact">تماس با ما</Link>
               </div>
-
             </div>
           </div>
         </div>
 
-        <div>
-          ساعات پاسخگویی: ۸ صبح
-        </div>
+        <div>ساعات پاسخگویی: ۸ صبح</div>
       </section>
 
       {/* Support Links */}
@@ -172,35 +155,22 @@ const Footer = () => {
         aria-label="لینک‌های پشتیبانی فروشگاه پوشانا"
       >
         <div className="flex flex-col mr-[2rem]" dir="rtl">
-
           <h3 className={styles.footer__title}>
             <strong>پشتیبانی و خدمات مشتریان</strong>
           </h3>
 
           <ul className="text-right text-[14px] mt-[1rem] list-disc">
-
             <li className="cursor-pointer">
-              <Link href="/contact">
-                تماس با ما
-              </Link>
+              <Link href="/contact">تماس با ما</Link>
             </li>
 
-            <li>
-              سوالات متداول
-            </li>
+            <li>سوالات متداول</li>
 
-            <li>
-              گزارش خطای فنی
-            </li>
+            <li>گزارش خطای فنی</li>
 
-            <li>
-              پیگیری سفارش‌ها
-            </li>
+            <li>پیگیری سفارش‌ها</li>
 
-            <li>
-              پیشنهاد امکانات جدید
-            </li>
-
+            <li>پیشنهاد امکانات جدید</li>
           </ul>
         </div>
 
@@ -232,7 +202,7 @@ const Footer = () => {
           </span>
         </span>
 
-        <span className={styles.footer__icon}>
+        <span className={`${styles.footer__icon} ${styles.footer__none}`}>
           <span className="w-[30px] h-[30px]">
             <Pintrest color="#fff" />
           </span>
@@ -255,28 +225,20 @@ const Footer = () => {
 
       {/* Copyright and Developer Credit */}
       <div className={styles.footer__copy}>
+        <p>©️ تمامی حقوق متعلق به فروشگاه اینترنتی پوشانا است.</p>
 
-        <p>
-          ©️ تمامی حقوق متعلق به فروشگاه اینترنتی پوشانا است.
-        </p>
-
-        <p>
-          طراحی و توسعه توسط{" "}
+        <p className={styles.footer__developer}>
           <Link
-            href="https://rezanikafarin1937.github.io/resume/"
+            href="https://rezanikafarin1937.github.io/poyapage"
             target="_blank"
             rel="noopener noreferrer"
           >
-            رضا نیک‌آفرین
+            طراحی و توسعه توسط رضا نیک‌آفرین
+            {" | "}
+            با همکاری <span>پویا پیج</span>
           </Link>
-
-          {" | "}
-
-          با همکاری <span>پویا پیج</span>
         </p>
-
       </div>
-
     </footer>
   );
 };
