@@ -10,7 +10,7 @@ import {
   MenIcon,
   WomenIcon,
   ChildIcon,
-  UserLogin
+  Clothes,
 } from "@/icons";
 
 const navs = [
@@ -18,7 +18,7 @@ const navs = [
   { key: "men", title: "مردانه", icon: MenIcon, link: "/menswear/" },
   { key: "women", title: "زنانه", icon: WomenIcon, link: "/feminine/" },
   { key: "child", title: "کودک", icon: ChildIcon, link: "/kidswear/" },
-  { key: "login", title: "لاگین", icon: UserLogin, link: "/login/" },
+  { key: "products", title: "همه", icon: Clothes, link: "/products/" },
 ];
 
 const MobileBottomNav = () => {
@@ -28,7 +28,11 @@ const MobileBottomNav = () => {
     <nav className={styles.navbar} aria-label="منوی اصلی موبایل">
       {navs.map((nav) => {
         const Icon = nav.icon;
-        const isActive = pathname === nav.link;
+
+        const normalizedPath = pathname.replace(/\/$/, "") || "/";
+        const normalizedLink = nav.link.replace(/\/$/, "") || "/";
+
+        const isActive = normalizedPath === normalizedLink;
 
         return (
           <Link
@@ -43,6 +47,7 @@ const MobileBottomNav = () => {
               aria-hidden="true"
               color={isActive ? "#e06c69" : "#000000"}
             />
+
             <span>{nav.title}</span>
           </Link>
         );

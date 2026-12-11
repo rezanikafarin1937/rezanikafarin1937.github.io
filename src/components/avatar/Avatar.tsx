@@ -1,25 +1,34 @@
-"use client";
-import { useRouter } from "next/navigation";
+
+import Link from "next/link";
 import styles from "./avatar.module.scss";
 import { IUsagesProps } from "../fetch-usage/fetchUsage";
 import { publicPath } from "@/utils/path";
 
 const Avatar = (data: IUsagesProps) => {
-  const router = useRouter();
-  const handleClick = (title: string) => {
-    router.push(`/usage?title=${title}`);
-  };
   return (
     <div className={styles.parent}>
-      <div
+      <Link
+        href={`/usage?title=${encodeURIComponent(data.title)}`}
         className={styles.parent__avatar}
-        onClick={() => handleClick(data.title)}
+        aria-label={`مشاهده محصولات ${data.title}`}
       >
-        <img src={publicPath(`/usage/${data.image}`)} alt="سایت پوشاک" />{" "}
-      </div>
-      <p>{data.title}</p>
+        <img
+          src={publicPath(`/usage/${data.image}`)}
+          alt={`دسته‌بندی ${data.title} در فروشگاه پوشاک پوشانا`}
+          loading="lazy"
+          decoding="async"
+        />
+      </Link>
+
+      <p>
+        <Link href={`/usage?title=${encodeURIComponent(data.title)}`}>
+          {data.title}
+        </Link>
+      </p>
     </div>
   );
 };
 
 export default Avatar;
+
+

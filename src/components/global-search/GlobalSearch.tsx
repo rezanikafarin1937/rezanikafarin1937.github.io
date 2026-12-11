@@ -30,6 +30,7 @@ const GlobalSearchContent = () => {
         type="text"
         value={search}
         placeholder="جستجوی محصول..."
+        aria-label="جستجوی محصولات فروشگاه پوشانا"
         onChange={(e) => setSearch(e.target.value)}
         onKeyDown={(e) => {
           if (e.key === "Enter") {
@@ -39,12 +40,12 @@ const GlobalSearchContent = () => {
       />
 
       <span className={styles.parent__search}>
-        <span
+        <button
           className={styles.parent__wrapperSearchIcon}
           onClick={handleSearch}
         >
           <SearchIcon color="#989696" />
-        </span>
+        </button>
       </span>
     </div>
   );

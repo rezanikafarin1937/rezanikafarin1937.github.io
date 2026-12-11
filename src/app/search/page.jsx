@@ -64,13 +64,13 @@ function SearchContent() {
       >
         فروشگاه پوشانا
       </h1>
-
+      {title.length > 0 || title ?(
       <h6 className="box">
         نتایج یافت شده برای{" "}
         <span style={{ color: "var(--active-text)" }}>
           {title}
         </span>
-      </h6>
+      </h6>) : ""}
 
       <br />
 

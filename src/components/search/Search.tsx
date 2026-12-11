@@ -1,3 +1,4 @@
+
 "use client";
 
 import { Suspense, useState } from "react";
@@ -15,13 +16,17 @@ function SearchContent() {
   const [closeBox, setCloseBox] = useState(false);
 
   const handleSearch = () => {
+    const searchValue = search.trim();
+
+    if (!searchValue) return;
+
     setCloseBox(true);
 
     const currentSearchParams = new URLSearchParams(
       searchParams.toString()
     );
 
-    currentSearchParams.set("title", search);
+    currentSearchParams.set("title", searchValue);
 
     router.push(`/store?${currentSearchParams.toString()}`);
   };
@@ -32,14 +37,17 @@ function SearchContent() {
       style={closeBox ? { display: "none" } : {}}
     >
       <div className={styles.parent__search}>
-        <span
+        <button
+          type="button"
           className={styles.parent__closeicon}
           onClick={() => setCloseBox(true)}
+          aria-label="بستن جست‌وجو"
         >
           <CloseIcon />
-        </span>
+        </button>
 
         <input
+          type="search"
           value={search}
           onChange={(e) => setSearch(e.target.value)}
           onKeyDown={(e) => {
@@ -49,14 +57,17 @@ function SearchContent() {
           }}
           className="bg-gray-300"
           placeholder="جستجو"
+          aria-label="جستجوی محصولات"
         />
 
-        <span
+        <button
+          type="button"
           className={styles.parent__searchicon}
           onClick={handleSearch}
+          aria-label="جستجو"
         >
           <SearchIcon />
-        </span>
+        </button>
       </div>
     </div>
   );
@@ -71,53 +82,3 @@ function Search() {
 }
 
 export default Search;
-
-
-
-// "use client";
-// import { useRouter, useSearchParams } from "next/navigation";
-// import { useState } from "react";
-// import styles from "./search.module.scss";
-// import CloseIcon from "./icons/CloseIcon";
-// import SearchIcon from "./icons/SearchIcon";
-
-// function Search() {
-//   const router = useRouter();
-//   const searchParams = useSearchParams();
-//   const [search, setSearch] = useState("");
-//   const [closeBox, setCloseBox] = useState(false);
-//   const handleSearch = () => {
-//     setCloseBox(true);
-//     const currentSearchParams = new URLSearchParams(searchParams.toString());
-//     currentSearchParams.set("title", search);
-//     router.push(`/store?${currentSearchParams.toString()}`);
-//   };
-//   return (
-//     <div className={styles.parent} style={closeBox ? { display: "none" } : {}}>
-//       <div className={styles.parent__search}>
-//         <span
-//           className={styles.parent__closeicon}
-//           onClick={() => setCloseBox(true)}
-//         >
-//           <CloseIcon />
-//         </span>
-//         <input
-//           onChange={(e) => setSearch(e.target.value)}
-//           onKeyDown={(e) => {
-//             if (e.key === "Enter") {
-//               handleSearch();
-//             }
-//           }}
-//           className="bg-gray-300"
-//           placeholder="جستجو"
-//         />
-//         <span className={styles.parent__searchicon} onClick={handleSearch}>
-//           <SearchIcon />
-          
-//         </span>
-//       </div>
-//     </div>
-//   );
-// }
-
-// export default Search;

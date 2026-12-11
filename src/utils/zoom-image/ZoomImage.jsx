@@ -1,76 +1,98 @@
 "use client";
-import { publicPath,productImagePath } from "@/utils/path";
+
 import { useState, useRef, useEffect } from "react";
+import { productImagePath } from "@/utils/path";
 import HorizontalScroll from "@/components/horizontal-scroll/HorizontalScroll";
 import styles from "./zoomimage.module.scss";
 
-const ZoomImage = ({ images }) => {
+const ZoomImage = ({ images = [], alt = "تصویر محصول پوشانا" }) => {
   const [activeImage, setActiveImage] = useState(0);
   const zoomImage = useRef(null);
+
   useEffect(() => {
-    function handleMouseEnter(e) {
-      this.style.backgroundSize = "500%";
+    const el = zoomImage.current;
+
+    if (!el) return;
+
+    function handleMouseEnter() {
+      el.style.backgroundSize = "500%";
     }
 
     function handleMouseLeave() {
-      this.style.backgroundSize = "cover";
-      this.style.backgroundPosition = "center";
+      el.style.backgroundSize = "cover";
+      el.style.backgroundPosition = "center";
     }
 
     function handleMouseMove(e) {
-      let x = 100 / (this.offsetWidth / e.offsetX);
-      let y = 100 / (this.offsetHeight / e.offsetY);
-      this.style.backgroundPosition = `${x}% ${y}%`;
+      const x = (e.offsetX / el.offsetWidth) * 100;
+      const y = (e.offsetY / el.offsetHeight) * 100;
+
+      el.style.backgroundPosition = `${x}% ${y}%`;
     }
 
-    const el = zoomImage.current;
-    if (el) {
-      el.addEventListener("mouseenter", handleMouseEnter);
-      el.addEventListener("mouseleave", handleMouseLeave);
-      el.addEventListener("mousemove", handleMouseMove);
-    }
+    el.addEventListener("mouseenter", handleMouseEnter);
+    el.addEventListener("mouseleave", handleMouseLeave);
+    el.addEventListener("mousemove", handleMouseMove);
+
+    return () => {
+      el.removeEventListener("mouseenter", handleMouseEnter);
+      el.removeEventListener("mouseleave", handleMouseLeave);
+      el.removeEventListener("mousemove", handleMouseMove);
+    };
   }, []);
+
+  if (!images.length) return null;
+
+  const activeImagePath = productImagePath(images[activeImage]);
 
   return (
     <div className={styles.parent}>
       <div className={styles.parent__thumbnails}>
         {images.map((image, index) => (
-          <div
+          <button
             key={index}
-            className={`${styles.parent__img} ${index == activeImage ? styles.parent__active : ""}`}
-            onClick={() => {
-              setActiveImage(() => index);
-            }}
+            type="button"
+            className={`${styles.parent__img} ${
+              index === activeImage ? styles.parent__active : ""
+            }`}
+            onClick={() => setActiveImage(index)}
+            aria-label={`نمایش تصویر ${index + 1} از ${images.length} برای ${alt}`}
+            aria-pressed={index === activeImage}
           >
             <img
               src={productImagePath(image)}
-              alt="فروشگاه لباس پوشانا"
+              alt={`${alt} - تصویر ${index + 1}`}
             />
-          </div>
+          </button>
         ))}
       </div>
+
       <div
         ref={zoomImage}
         className={styles.parent__image}
+        role="img"
+        aria-label={alt}
         style={{
-         backgroundImage: `url(${productImagePath(images[activeImage])})`,
+          backgroundImage: `url(${activeImagePath})`,
         }}
-      ></div>
+      />
+
       <div className={styles.parent__horizontalscroll}>
         <HorizontalScroll gap="1px">
           {images.map((image, index) => (
-            <div
+            <button
               key={index}
+              type="button"
               className={styles.parent__img}
-              onClick={() => {
-                setActiveImage(() => index);
-              }}
+              onClick={() => setActiveImage(index)}
+              aria-label={`نمایش تصویر ${index + 1} از ${images.length} برای ${alt}`}
+              aria-pressed={index === activeImage}
             >
               <img
-               src={productImagePath(image)}
-                alt="فروشگاه لباس پوشانا"
+                src={productImagePath(image)}
+                alt={`${alt} - تصویر ${index + 1}`}
               />
-            </div>
+            </button>
           ))}
         </HorizontalScroll>
       </div>

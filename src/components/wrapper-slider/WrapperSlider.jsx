@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 import styles from "./wrapperslider.module.scss";
 
 /**
@@ -29,11 +31,11 @@ const WrapperSlider = ({
       <div className={styles.wrapper__header} style={headerStyle}>
         <span className={styles.wrapper__title}>{title}</span>
 
-        <span className={styles.wrapper__btnTitle}>
+        <Link href="/products" className={styles.wrapper__btnTitle}>
           <div className={styles.wrapper__arrow} style={arrowStyle}></div>
           <span style={{ margin: "0 .25rem" }}></span>
           {btnTitle}
-        </span>
+        </Link>
       </div>
 
       <div className={styles.wrapper__content}>{children}</div>

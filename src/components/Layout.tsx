@@ -1,3 +1,4 @@
+
 import React from "react";
 import Navbar from "./navbar/Navbar";
 import Footer from "./footer/Footer";
@@ -12,9 +13,15 @@ const Layout = ({ children }: ILayoutChildren) => {
   return (
     <>
       <div className="mb-14"></div>
+
       <Navbar />
-      <Container>{children}</Container>
+
+      <main>
+        <Container>{children}</Container>
+      </main>
+
       <MobileBottomNav />
+
       <Footer />
     </>
   );

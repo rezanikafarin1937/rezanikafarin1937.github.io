@@ -41,4 +41,7 @@
 
 .parent__wrapperSearchIcon {
   @apply w-[30px] h-[25px];
+  background: none;
+  border: none;
+  cursor: pointer;
 }
