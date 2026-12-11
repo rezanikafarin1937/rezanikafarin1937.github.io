@@ -8,7 +8,6 @@ const nextConfig: NextConfig = {
     ignoreBuildErrors: true,
   },
   output: "export",
-  basePath: "/poshana",
   images: {
     unoptimized: true,
   },

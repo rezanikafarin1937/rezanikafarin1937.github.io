@@ -57,7 +57,7 @@ const ItemCard = ({
         <img
           src={imageSrc}
           alt={title}
-          // loading={priority ? "eager" : "lazy"}
+          loading={priority ? "eager" : "lazy"}
           fetchPriority={priority ? "high" : "auto"}
           decoding="async"
         />

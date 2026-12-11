@@ -1,5 +1,5 @@
 
-const BASE_PATH = "/poshana";
+const BASE_PATH = "";
 
 const PRODUCTS_URL = `${BASE_PATH}/database/products.json`;
 const USAGES_URL = `${BASE_PATH}/database/usage.json`;
