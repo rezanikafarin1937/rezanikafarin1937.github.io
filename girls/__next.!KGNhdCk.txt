@@ -1,4 +1,5 @@
 1:"$Sreact.fragment"
-2:I[339756,["/_next/static/chunks/d96012bcfc98706a.js","/_next/static/chunks/d80b3790a119a285.js"],"default"]
-3:I[837457,["/_next/static/chunks/d96012bcfc98706a.js","/_next/static/chunks/d80b3790a119a285.js"],"default"]
-0:{"buildId":"fZc2IQePqEvxX_1eT3rKK","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","div",null,{"children":["$","h1",null,{"children":"Not Found"}]}],[]]}]]}],"loading":null,"isPartial":false}
+2:I[39756,["/poshana/_next/static/chunks/ff1a16fafef87110.js","/poshana/_next/static/chunks/247eb132b7f7b574.js"],"default"]
+3:I[37457,["/poshana/_next/static/chunks/ff1a16fafef87110.js","/poshana/_next/static/chunks/247eb132b7f7b574.js"],"default"]
+4:I[5234,["/poshana/_next/static/chunks/4cf8f2d2538dc520.js","/poshana/_next/static/chunks/a2acd87cc39c6782.js","/poshana/_next/static/chunks/7924c2e837fafcb3.js"],"default"]
+0:{"buildId":"Hs9KI-MSc3zxo0VOMR_Hx","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","$L4",null,{}],[]]}]]}],"loading":null,"isPartial":false}
