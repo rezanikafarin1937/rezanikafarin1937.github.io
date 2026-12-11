@@ -1,10 +1,10 @@
 1:"$Sreact.fragment"
-2:I[47257,["/poshana/_next/static/chunks/ff1a16fafef87110.js","/poshana/_next/static/chunks/247eb132b7f7b574.js"],"ClientPageRoot"]
-3:I[8562,["/poshana/_next/static/chunks/4cf8f2d2538dc520.js","/poshana/_next/static/chunks/a2acd87cc39c6782.js","/poshana/_next/static/chunks/6171745f902b9d6f.js","/poshana/_next/static/chunks/0781b63a619dea24.js"],"default"]
-6:I[97367,["/poshana/_next/static/chunks/ff1a16fafef87110.js","/poshana/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
+2:I[47257,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/247eb132b7f7b574.js"],"ClientPageRoot"]
+3:I[8562,["/_next/static/chunks/4cf8f2d2538dc520.js","/_next/static/chunks/a2acd87cc39c6782.js","/_next/static/chunks/6171745f902b9d6f.js","/_next/static/chunks/0781b63a619dea24.js"],"default"]
+6:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/247eb132b7f7b574.js"],"OutletBoundary"]
 7:"$Sreact.suspense"
-:HL["/poshana/_next/static/chunks/ba74d98ffe6a1f55.css","style"]
-0:{"buildId":"Hs9KI-MSc3zxo0VOMR_Hx","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","link","0",{"rel":"stylesheet","href":"/poshana/_next/static/chunks/ba74d98ffe6a1f55.css","precedence":"next"}],["$","script","script-0",{"src":"/poshana/_next/static/chunks/6171745f902b9d6f.js","async":true}],["$","script","script-1",{"src":"/poshana/_next/static/chunks/0781b63a619dea24.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+:HL["/_next/static/chunks/ba74d98ffe6a1f55.css","style"]
+0:{"buildId":"lG38GRnFwjCwnE3MaHisq","rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/ba74d98ffe6a1f55.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/6171745f902b9d6f.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0781b63a619dea24.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
 4:{}
 5:{}
 8:null
